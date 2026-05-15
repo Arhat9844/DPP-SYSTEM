@@ -2,3 +2,7 @@ numpy
 pandas 
 flask 
 seaborn
+
+-e. #to link with setup.py but when we install by pip install -r requirments.text then it will givwe error as this is not any modukle so we have t remove it 
+#for this we need function in setup.py ===>  if HYPEN_E_DOT in requirements:
+            #requirements.remove(HYPEN_E_DOT)
